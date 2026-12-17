@@ -46,7 +46,7 @@ Calibración opcional por consola:
 1. **1. Cámara y bloqueo**: elige cámara V4L2 (`Actualizar`, `Usar cámara integrada`, `Usar webcam conectada`) → **Conectar** → **Aplicar y bloquear** (exposición/enfoque manuales V4L2; se muestran los estados del controlador).
 2. **2. Calibración**: modelo **Ojo de pez**, tablero **10×7 (9×6 esquinas)**, cuadrado **24 mm**; captura 20–30 fotos variadas cubriendo bordes → **Calcular y aplicar** → **Guardar evidencia**.
 3. **3. Captura por pares**: objeto, tablero y fondo quietos; **Capturar A**; desplaza solo la cámara lateralmente 3–5 cm (5–10 % de la distancia); **Capturar B**. Repite para varios pares/ángulos manteniendo todo fijo. **RECONSTRUIR TODO** fusiona.
-4. **Abrir sesión guardada** (barra superior): abre el **Restaurador de sesiones y calibraciones** que busca sesiones/calibraciones en `sesiones/` o en la carpeta local opcional `../datos_prueba/` (los datos de prueba no se versionan en el repo) y las lista por fecha/hora (más reciente primero). Al abrir una sesión con pares `par_XX_A/B` valida los pares con su calibración (o busca automáticamente la más reciente compatible) y reconstruye para aplicar filtros. También permite cargar una calibración directamente o examinar cualquier carpeta exportada.
+4. **Abrir sesión guardada** (barra superior): abre el **Restaurador de sesiones y calibraciones** que escanea `sesiones/` y `calibraciones/` del repositorio (sesiones de intentos y calibraciones guardadas) y las lista por fecha/hora (más reciente primero). Al abrir una sesión con pares `par_XX_A/B` valida los pares con su calibración (o busca automáticamente la más reciente compatible) y reconstruye para aplicar filtros. También permite cargar una calibración directamente o examinar cualquier carpeta exportada.
 5. **4. Resultados**:
    - Visor por defecto: **Open3D embebido** en la pestaña (render GPU/Vulkan, sin Matplotlib); botones **Vista inicial**, **Zoom ±**, **Guardar vista PNG**. Opcionales: **Abrir en Open3D externo**, **Abrir en CloudCompare**, **Guardar nube (.ply/.obj/.xyz)**, **Exportar resultados completos**.
    - Panel **Limpieza de nube (no destructiva)**:
@@ -82,6 +82,8 @@ MonoScan3D_v4/
 ├── demo.py                 # escena sintética de prueba (no evidencia física)
 ├── test_*.py               # pruebas unitarias
 ├── tablero_10x7.png / tablero_9x6.png  # patrones imprimibles usados por la app
+├── sesiones/               # intentos/sesiones guardadas (pares A/B + calibración)
+├── calibraciones/          # evidencia de calibración (calibration.npz + fotos)
 └── capturas/               # imágenes usadas por este README (01–05)
 ```
 

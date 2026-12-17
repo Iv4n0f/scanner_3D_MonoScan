@@ -1,0 +1,164 @@
+{
+  "calibracion": {
+    "modelo": "fisheye",
+    "size": [
+      1280,
+      720
+    ],
+    "patron": [
+      9,
+      6
+    ],
+    "lado_cuadrado_mm": 24.0,
+    "rms_px": 0.9292295331842819,
+    "balance": 0.0
+  },
+  "resultado": {
+    "pares": 4,
+    "puntos_antes_fusion": 131753,
+    "puntos_resultado": 45268,
+    "modelo_calibracion": "fisheye",
+    "patron_tablero": [
+      9,
+      6
+    ],
+    "lado_cuadrado_mm": 24.0,
+    "error_pose_medio_px": 0.3741566234438122,
+    "error_pose_max_px": 0.482078538493523,
+    "baseline_medio_mm": 28.953994921825362,
+    "voxel_mm": 0.0,
+    "segundos": 2.21,
+    "unidades": "milímetros (sistema de coordenadas del tablero)",
+    "pares_detalle": [
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.2439720297991926,
+        "pose_error_b_px": 0.2844585551612983,
+        "baseline_mm": 18.961669902692254,
+        "distancia_tablero_mm": 628.0503813643923,
+        "puntos_resultado": 33386,
+        "pixeles_tablero_excluidos": 87574,
+        "rango_disparidad": [
+          -3,
+          77
+        ],
+        "segundos": 0.514,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 1
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.30559310180882504,
+        "pose_error_b_px": 0.32208882920483123,
+        "baseline_mm": 30.376852354860862,
+        "distancia_tablero_mm": 629.6609534554647,
+        "puntos_resultado": 32377,
+        "pixeles_tablero_excluidos": 89277,
+        "rango_disparidad": [
+          -45,
+          115
+        ],
+        "segundos": 0.652,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 2
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.3612015215971623,
+        "pose_error_b_px": 0.40800057091559594,
+        "baseline_mm": 38.09409038103415,
+        "distancia_tablero_mm": 632.7576203523565,
+        "puntos_resultado": 26494,
+        "pixeles_tablero_excluidos": 83943,
+        "rango_disparidad": [
+          9,
+          89
+        ],
+        "segundos": 0.51,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 3
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.4398814471994062,
+        "pose_error_b_px": 0.482078538493523,
+        "baseline_mm": 28.383367048714177,
+        "distancia_tablero_mm": 640.8561225733554,
+        "puntos_resultado": 39496,
+        "pixeles_tablero_excluidos": 95566,
+        "rango_disparidad": [
+          11,
+          75
+        ],
+        "segundos": 0.509,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 4
+      }
+    ],
+    "metodo": "Estéreo monocular secuencial. Tablero presente en A y B: solvePnP da pose relativa y escala; corrección fisheye/pinhole; SGBM + consistencia L-R; nube transformada al sistema del tablero; tablero excluido; fusión por pares.",
+    "origen": "Cámara V4L2",
+    "calibracion": {
+      "modelo": "fisheye",
+      "rms_px": 0.9292295331842819,
+      "size": [
+        1280,
+        720
+      ],
+      "patron": [
+        9,
+        6
+      ],
+      "lado_mm": 24.0,
+      "balance": 0.0
+    },
+    "fondo_eliminado": {
+      "planos_eliminados": 2,
+      "puntos_eliminados": 86485,
+      "puntos_restantes": 45268,
+      "detalle": [
+        {
+          "normal": [
+            0.017382442393621775,
+            -0.999848911980868,
+            6.250685690334379e-05
+          ],
+          "d": -48.58906747863343,
+          "puntos_eliminados": 74366
+        },
+        {
+          "normal": [
+            -0.3124774828193223,
+            0.0013050992850512921,
+            0.9499242703746211
+          ],
+          "d": 79.21999587598859,
+          "puntos_eliminados": 12119
+        }
+      ]
+    }
+  }
+}

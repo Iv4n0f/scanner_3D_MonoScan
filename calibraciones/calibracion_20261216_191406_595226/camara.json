@@ -1,0 +1,129 @@
+{
+  "camara": {
+    "indice": 2,
+    "dispositivo": "/dev/video2",
+    "nombre": "USB 2.0 Camera: USB Camera",
+    "tipo": "externa",
+    "backend": "V4L2",
+    "resolucion_solicitada": [
+      1280,
+      720
+    ],
+    "resolucion_real": [
+      1280,
+      720
+    ],
+    "fps_solicitados": 30,
+    "fps_aceptado": true,
+    "fps_reportados": 5.0
+  },
+  "parametros": {
+    "Exposición automática": {
+      "solicitado": 1.0,
+      "aceptado": true,
+      "leido": 1.0,
+      "estado": "Coincide (según controlador)"
+    },
+    "Enfoque automático": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": -1.0,
+      "estado": "Sin cambios / enfoque fijo o no legible"
+    },
+    "Balance blanco automático": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 1.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Exposición": {
+      "solicitado": 157.0,
+      "aceptado": true,
+      "leido": 157.0,
+      "estado": "Coincide (según controlador)"
+    },
+    "Enfoque": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": -1.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Temperatura de blanco": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 4600.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Ganancia": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 0.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Brillo": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 0.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Contraste": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 32.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Saturación": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 64.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Nitidez": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 1.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Zoom": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": -1.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Gamma": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 100.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Tono": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 0.0,
+      "estado": "Sin cambios / no solicitado"
+    },
+    "Compensación contraluz": {
+      "solicitado": null,
+      "aceptado": false,
+      "leido": 3.0,
+      "estado": "Sin cambios / no solicitado"
+    }
+  },
+  "lecturas": {
+    "Exposición automática": 1.0,
+    "Enfoque automático": -1.0,
+    "Balance blanco automático": 1.0,
+    "Exposición": 157.0,
+    "Enfoque": -1.0,
+    "Temperatura de blanco": 4600.0,
+    "Ganancia": 0.0,
+    "Brillo": 0.0,
+    "Contraste": 32.0,
+    "Saturación": 64.0,
+    "Nitidez": 1.0,
+    "Zoom": -1.0,
+    "Gamma": 100.0,
+    "Tono": 0.0,
+    "Compensación contraluz": 3.0
+  }
+}
