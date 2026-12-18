@@ -121,7 +121,7 @@ Imágenes almacenadas en `capturas/` (6 imágenes finales):
 
 ![Panetón limpio](capturas/06_paneton_limpio.png)
 
-*Figura 6. Nube de puntos RGB limpia de un panetón (8,254 puntos) obtenida en la sesión `sesiones/paneton_limpio` (14 pares, 559,476 puntos brutos), visualizada en el visor Open3D embebido de la aplicación.*
+*Figura 6. Nube de puntos RGB limpia de un panetón (8,254 puntos) obtenida en la sesión `sesiones/paneton_limpio` (14 pares, 559,476 puntos brutos), visualizada en CloudCompare.*
 
 ## Limitaciones y alcance
 
