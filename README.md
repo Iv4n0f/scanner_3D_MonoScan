@@ -128,8 +128,6 @@ Imágenes almacenadas en `capturas/` (6 imágenes finales):
 - Estéreo pasivo: falla en superficies lisas, brillantes, transparentes o sin textura; puede presentar huecos por oclusión.
 - Un par solo cubre la superficie visible/solapada; para más cobertura, captura varios pares con objeto y tablero fijos.
 - Si se mueve el tablero u objeto entre pares, las nubes no se alinean automáticamente (no hay ICP).
-- La precisión métrica depende del lado del cuadrado bien medido, tablero rígido/plano/mate, calibración con cobertura de bordes y baseline de 5–10 % de la distancia.
-- El RMS de calibración en píxeles no es el error 3D; para el informe conviene medir un objeto conocido.
-- La app ya no usa Matplotlib; el visor integrado es Open3D embebido.
-- El panel de Resultados tiene barra de desplazamiento vertical y el visor Open3D incluye botón **Pantalla completa** (ESC para salir). F11 alterna pantalla completa de la ventana.
+- **Escala métrica y precisión:** todas las coordenadas están en milímetros porque el tamaño físico del cuadrado del tablero (24 mm) define la escala. Para que sea confiable, el lado del cuadrado debe medirse con precisión (regla o calibre), el tablero debe ser rígido, plano y mate (sin reflejos ni arrugas) y la calibración debe cubrir los bordes de la imagen para corregir bien la distorsión. Además, el desplazamiento de la cámara entre A y B debe ser de aproximadamente 5–10 % de la distancia al objeto: muy pequeño reduce la precisión en profundidad; demasiado grande pierde solapamiento entre ambas vistas.
+- **RMS en píxeles ≠ error en milímetros:** el RMS de calibración (por ejemplo, 0.833 px) mide cuánto se desvían las esquinas reales del tablero de las predichas por el modelo de cámara; es un error de reproyección en píxeles, no el error métrico de la nube. Para conocer el error real en milímetros conviene medir un objeto de dimensiones conocidas con calibre o regla y compararlo con la nube en CloudCompare u Open3D.
 - **No se realiza reconstrucción de superficie ni mallado**: la entrega es la nube de puntos RGB limpia en milímetros.
