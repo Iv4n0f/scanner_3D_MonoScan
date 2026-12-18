@@ -1,0 +1,672 @@
+{
+  "calibracion": {
+    "modelo": "fisheye",
+    "size": [
+      1280,
+      720
+    ],
+    "patron": [
+      9,
+      6
+    ],
+    "lado_cuadrado_mm": 24.0,
+    "rms_px": 0.8045533044303503,
+    "balance": 0.0
+  },
+  "resultado": {
+    "R_vista": [
+      [
+        0.9917573045560861,
+        -0.11644731714460471,
+        0.05345531956195326
+      ],
+      [
+        -0.12707228389841213,
+        -0.8403718049846071,
+        0.5269040368527792
+      ],
+      [
+        -0.016434218097860442,
+        -0.5293536168920898,
+        -0.8482421026798744
+      ]
+    ],
+    "vista_por_defecto": "X derecha, Y profundidad, Z arriba (orientación de la imagen A del primer par)",
+    "pares": 14,
+    "puntos_antes_fusion": 559476,
+    "puntos_resultado": 8254,
+    "modelo_calibracion": "fisheye",
+    "patron_tablero": [
+      9,
+      6
+    ],
+    "lado_cuadrado_mm": 24.0,
+    "error_pose_medio_px": 0.5635019464665164,
+    "error_pose_max_px": 0.7012797225588085,
+    "baseline_medio_mm": 150.30301955918372,
+    "voxel_mm": 0.0,
+    "segundos": 6.935,
+    "unidades": "milímetros (sistema de coordenadas del tablero)",
+    "pares_detalle": [
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5218088128182865,
+        "pose_error_b_px": 0.5345243498203918,
+        "baseline_mm": 181.34947991530981,
+        "distancia_tablero_mm": 945.7043998279793,
+        "R_tablero_a_camara": [
+          [
+            0.9917573045560861,
+            -0.11644731714460471,
+            0.05345531956195326
+          ],
+          [
+            0.016434218097860442,
+            0.5293536168920898,
+            0.8482421026798744
+          ],
+          [
+            -0.12707228389841213,
+            -0.8403718049846071,
+            0.5269040368527792
+          ]
+        ],
+        "puntos_resultado": 50583,
+        "pixeles_tablero_excluidos": 29527,
+        "rango_disparidad": [
+          -202,
+          -10
+        ],
+        "segundos": 0.724,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 1
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5163976950466812,
+        "pose_error_b_px": 0.4324098451602386,
+        "baseline_mm": 135.5303928773711,
+        "distancia_tablero_mm": 852.7293480668138,
+        "R_tablero_a_camara": [
+          [
+            0.9588026202665905,
+            0.27966535893816086,
+            0.04984799273702026
+          ],
+          [
+            -0.1893827489956999,
+            0.4984942854884008,
+            0.8459536758701629
+          ],
+          [
+            0.21173499888481376,
+            -0.8205429509449207,
+            0.5309214215887785
+          ]
+        ],
+        "puntos_resultado": 52055,
+        "pixeles_tablero_excluidos": 42995,
+        "rango_disparidad": [
+          -153,
+          7
+        ],
+        "segundos": 0.593,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 2
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5476292135674202,
+        "pose_error_b_px": 0.48568158461175465,
+        "baseline_mm": 158.8085151247882,
+        "distancia_tablero_mm": 811.317994954718,
+        "R_tablero_a_camara": [
+          [
+            0.7151437601323269,
+            0.6974190229511129,
+            0.04664878100992076
+          ],
+          [
+            -0.3989860992141837,
+            0.3525062717059314,
+            0.8464924223180226
+          ],
+          [
+            0.5739159302351226,
+            -0.6239759889882774,
+            0.5303531561030393
+          ]
+        ],
+        "puntos_resultado": 32011,
+        "pixeles_tablero_excluidos": 31827,
+        "rango_disparidad": [
+          -148,
+          12
+        ],
+        "segundos": 0.485,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 3
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5397515763611765,
+        "pose_error_b_px": 0.5661579159738647,
+        "baseline_mm": 125.78348163984369,
+        "distancia_tablero_mm": 771.737426673395,
+        "R_tablero_a_camara": [
+          [
+            0.24265330796116102,
+            0.9691370794970935,
+            0.043505094866579386
+          ],
+          [
+            -0.5230726152528784,
+            0.09293579375315947,
+            0.8472059828707446
+          ],
+          [
+            0.8170155514480859,
+            -0.2283336580167592,
+            0.5294802444932819
+          ]
+        ],
+        "puntos_resultado": 9552,
+        "pixeles_tablero_excluidos": 7488,
+        "rango_disparidad": [
+          -77,
+          19
+        ],
+        "segundos": 0.373,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 4
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5666640866140671,
+        "pose_error_b_px": 0.5574037377718031,
+        "baseline_mm": 123.23504005161429,
+        "distancia_tablero_mm": 762.197272484903,
+        "R_tablero_a_camara": [
+          [
+            -0.18400692532836715,
+            0.9820789184490373,
+            0.04077314519594849
+          ],
+          [
+            -0.5139637961092276,
+            -0.13149170499913126,
+            0.8476739631517614
+          ],
+          [
+            0.8378440593094834,
+            0.1350219591562447,
+            0.5289483933479864
+          ]
+        ],
+        "puntos_resultado": 39171,
+        "pixeles_tablero_excluidos": 28423,
+        "rango_disparidad": [
+          -135,
+          9
+        ],
+        "segundos": 0.458,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 5
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.6130904828540488,
+        "pose_error_b_px": 0.6092138824461587,
+        "baseline_mm": 132.76359345189573,
+        "distancia_tablero_mm": 761.1961653225239,
+        "R_tablero_a_camara": [
+          [
+            -0.3812213858835768,
+            0.9237192259121628,
+            0.0375905124365144
+          ],
+          [
+            -0.4789814883595497,
+            -0.2321281812679853,
+            0.8465773687443385
+          ],
+          [
+            0.7907256090160957,
+            0.30472823817534866,
+            0.5309366366193543
+          ]
+        ],
+        "puntos_resultado": 39314,
+        "pixeles_tablero_excluidos": 31578,
+        "rango_disparidad": [
+          -147,
+          -3
+        ],
+        "segundos": 0.451,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 6
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.49620724578488234,
+        "pose_error_b_px": 0.5568968827151938,
+        "baseline_mm": 156.52894127737773,
+        "distancia_tablero_mm": 802.2729980614411,
+        "R_tablero_a_camara": [
+          [
+            -0.6991506915292305,
+            0.7138390294610951,
+            0.04027593018466996
+          ],
+          [
+            -0.35133638062279016,
+            -0.39207667872352603,
+            0.8501991682258968
+          ],
+          [
+            0.6226966020343105,
+            0.5802669368654142,
+            0.5249183020201833
+          ]
+        ],
+        "puntos_resultado": 52885,
+        "pixeles_tablero_excluidos": 35544,
+        "rango_disparidad": [
+          -181,
+          11
+        ],
+        "segundos": 0.662,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 7
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5072657933560027,
+        "pose_error_b_px": 0.4941641805349078,
+        "baseline_mm": 98.32559823838102,
+        "distancia_tablero_mm": 861.9148423375416,
+        "R_tablero_a_camara": [
+          [
+            -0.9020139409217169,
+            0.43003288943461754,
+            0.03798110566304419
+          ],
+          [
+            -0.19701107871459317,
+            -0.48832478415695596,
+            0.8501326602606057
+          ],
+          [
+            0.384132119519555,
+            0.7593488125904827,
+            0.5251970064374296
+          ]
+        ],
+        "puntos_resultado": 31909,
+        "pixeles_tablero_excluidos": 18624,
+        "rango_disparidad": [
+          -89,
+          23
+        ],
+        "segundos": 0.421,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 8
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.570380045169219,
+        "pose_error_b_px": 0.602397245562522,
+        "baseline_mm": 135.36295920383145,
+        "distancia_tablero_mm": 947.3594571407293,
+        "R_tablero_a_camara": [
+          [
+            -0.9992589418882758,
+            -0.0117002383432611,
+            0.03666976246220089
+          ],
+          [
+            0.03727871839846359,
+            -0.5314042335762315,
+            0.8462977240261407
+          ],
+          [
+            0.00958458193618307,
+            0.8470375699813844,
+            0.5314466020487282
+          ]
+        ],
+        "puntos_resultado": 26642,
+        "pixeles_tablero_excluidos": 14598,
+        "rango_disparidad": [
+          -130,
+          -2
+        ],
+        "segundos": 0.429,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 9
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5502565306991131,
+        "pose_error_b_px": 0.4948009627293866,
+        "baseline_mm": 121.25778610459425,
+        "distancia_tablero_mm": 1010.4845144869523,
+        "R_tablero_a_camara": [
+          [
+            -0.9139284464499803,
+            -0.4040215934553496,
+            0.03874721656229846
+          ],
+          [
+            0.2414355546962534,
+            -0.46442987221778886,
+            0.8520644146543621
+          ],
+          [
+            -0.3262570576984319,
+            0.7880808624840274,
+            0.5220008491261234
+          ]
+        ],
+        "puntos_resultado": 57520,
+        "pixeles_tablero_excluidos": 17016,
+        "rango_disparidad": [
+          -119,
+          9
+        ],
+        "segundos": 0.41,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 10
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.4393960122302892,
+        "pose_error_b_px": 0.44228382932509974,
+        "baseline_mm": 168.0875323884775,
+        "distancia_tablero_mm": 1045.9610377811084,
+        "R_tablero_a_camara": [
+          [
+            -0.6760410904956773,
+            -0.7359724081652584,
+            0.03623614743382164
+          ],
+          [
+            0.4004371107353505,
+            -0.3256583849771936,
+            0.856502619167023
+          ],
+          [
+            -0.6185616899771114,
+            0.5935412628566578,
+            0.5148691144156771
+          ]
+        ],
+        "puntos_resultado": 57391,
+        "pixeles_tablero_excluidos": 18010,
+        "rango_disparidad": [
+          -178,
+          14
+        ],
+        "segundos": 0.527,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 11
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.7012797225588085,
+        "pose_error_b_px": 0.5849781253250389,
+        "baseline_mm": 165.43545636959033,
+        "distancia_tablero_mm": 975.1074513347152,
+        "R_tablero_a_camara": [
+          [
+            -0.16823480613750605,
+            -0.9846107858460313,
+            0.047314378359398446
+          ],
+          [
+            0.5151799286922627,
+            -0.04690143005182196,
+            0.8557978131145986
+          ],
+          [
+            -0.8404086452890112,
+            0.16835039725154977,
+            0.5151421674341312
+          ]
+        ],
+        "puntos_resultado": 43031,
+        "pixeles_tablero_excluidos": 22562,
+        "rango_disparidad": [
+          -161,
+          -1
+        ],
+        "segundos": 0.448,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 12
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.5951170175451699,
+        "pose_error_b_px": 0.5437546187936593,
+        "baseline_mm": 181.02830031277276,
+        "distancia_tablero_mm": 887.1029953666349,
+        "R_tablero_a_camara": [
+          [
+            0.2730108946349509,
+            -0.960525453073588,
+            0.05344067185582496
+          ],
+          [
+            0.49009585957729224,
+            0.1866721303310788,
+            0.8514455732358067
+          ],
+          [
+            -0.8278110290614751,
+            -0.20626286567250773,
+            0.5217130728750682
+          ]
+        ],
+        "puntos_resultado": 35983,
+        "pixeles_tablero_excluidos": 15253,
+        "rango_disparidad": [
+          -158,
+          2
+        ],
+        "segundos": 0.446,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 13
+      },
+      {
+        "modelo_calibracion": "fisheye",
+        "patron_tablero": [
+          9,
+          6
+        ],
+        "lado_cuadrado_mm": 24.0,
+        "pose_error_a_px": 0.542815442619246,
+        "pose_error_b_px": 0.589066484892845,
+        "baseline_mm": 220.74519687272436,
+        "distancia_tablero_mm": 892.1767811167919,
+        "R_tablero_a_camara": [
+          [
+            0.7092869203591504,
+            -0.7029741792668722,
+            0.05233897105885288
+          ],
+          [
+            0.33748629178490325,
+            0.40382562428923563,
+            0.8503104539076797
+          ],
+          [
+            -0.6188821111202902,
+            -0.5854503979428799,
+            0.5236723823955358
+          ]
+        ],
+        "puntos_resultado": 31429,
+        "pixeles_tablero_excluidos": 26201,
+        "rango_disparidad": [
+          -191,
+          -15
+        ],
+        "segundos": 0.484,
+        "metodo": "Estéreo con tablero: pose por solvePnP, rectificación, SGBM, consistencia L-R, máscara de tablero y transformación al marco del tablero.",
+        "unidades": "milímetros (sistema de coordenadas del tablero)",
+        "par": 14
+      }
+    ],
+    "metodo": "Estéreo monocular secuencial. Tablero presente en A y B: solvePnP da pose relativa y escala; corrección fisheye/pinhole; SGBM + consistencia L-R; nube transformada al sistema del tablero; tablero excluido; fusión por pares.",
+    "origen": "Sesión: paneton",
+    "calibracion": {
+      "modelo": "fisheye",
+      "rms_px": 0.8045533044303503,
+      "size": [
+        1280,
+        720
+      ],
+      "patron": [
+        9,
+        6
+      ],
+      "lado_mm": 24.0,
+      "balance": 0.0
+    },
+    "filtros_aplicados": [
+      {
+        "filtro": "planos_dominantes",
+        "tolerancia_mm": 8.0,
+        "max_planos": 2,
+        "planos_eliminados": 1,
+        "puntos_antes": 559476,
+        "puntos_eliminados": 517348,
+        "puntos_despues": 42128,
+        "detalle": [
+          {
+            "normal": [
+              -0.006140997547195701,
+              0.002841684249443588,
+              0.9999771062278136
+            ],
+            "d": -7.469313884684847,
+            "puntos_eliminados": 517348
+          }
+        ]
+      },
+      {
+        "filtro": "outliers",
+        "vecinos": 20,
+        "std_ratio": 2.0,
+        "radio_mm": 0.0,
+        "min_vecinos": 5,
+        "puntos_antes": 42128,
+        "puntos_eliminados": 1191,
+        "puntos_despues": 40937
+      },
+      {
+        "filtro": "outliers",
+        "vecinos": 20,
+        "std_ratio": 2.0,
+        "radio_mm": 5.0,
+        "min_vecinos": 5,
+        "puntos_antes": 40937,
+        "puntos_eliminados": 22932,
+        "puntos_despues": 18005
+      },
+      {
+        "filtro": "caja_rectangular_vista",
+        "criterio": "proyección en perspectiva de los puntos al rectángulo dibujado sobre la vista Open3D actual",
+        "puntos_antes": 18005,
+        "puntos_eliminados": 9683,
+        "puntos_despues": 8322
+      },
+      {
+        "filtro": "caja_rectangular_vista",
+        "criterio": "proyección en perspectiva de los puntos al rectángulo dibujado sobre la vista Open3D actual",
+        "puntos_antes": 8322,
+        "puntos_eliminados": 68,
+        "puntos_despues": 8254
+      }
+    ],
+    "puntos_sin_filtros": 559476
+  }
+}

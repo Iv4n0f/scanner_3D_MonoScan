@@ -84,7 +84,7 @@ MonoScan3D_v4/
 ├── tablero_10x7.png / tablero_9x6.png  # patrones imprimibles usados por la app
 ├── sesiones/               # intentos/sesiones guardadas (pares A/B + calibración)
 ├── calibraciones/          # evidencia de calibración (calibration.npz + fotos)
-└── capturas/               # imágenes usadas por este README (01–05)
+└── capturas/               # imágenes usadas por este README (01–06)
 ```
 
 ## Pruebas
@@ -97,7 +97,7 @@ Cubren calibración pinhole/fisheye, detección de tablero, pose/escala, reconst
 
 ## Capturas del resultado
 
-Imágenes almacenadas en `capturas/` (5 imágenes finales):
+Imágenes almacenadas en `capturas/` (6 imágenes finales):
 
 ![Pipeline](capturas/05_pipeline.png)
 
@@ -105,11 +105,11 @@ Imágenes almacenadas en `capturas/` (5 imágenes finales):
 
 ![Calibración](capturas/01_calibracion.png)
 
-*Figura 2. Calibración con tablero 10×7 y cuadrado de 24 mm (captura pendiente de tomar).*
+*Figura 2. Calibración con tablero 10×7 (9×6 esquinas internas) y cuadrado de 24 mm, modelo ojo de pez.*
 
 ![Pares](capturas/02_pares.png)
 
-*Figura 3. Captura/validación de pares A/B (captura pendiente de tomar).*
+*Figura 3. Captura y validación de pares A/B con overlay del tablero y tabla de errores/baseline.*
 
 ![Nube bruta](capturas/03_nube_bruta.png)
 
@@ -119,6 +119,9 @@ Imágenes almacenadas en `capturas/` (5 imágenes finales):
 
 *Figura 5. Nube de puntos RGB limpia de la botella tras la limpieza y el recorte rectangular, visualizada en CloudCompare.*
 
+![Panetón limpio](capturas/06_paneton_limpio.png)
+
+*Figura 6. Nube de puntos RGB limpia de un panetón (8,254 puntos) obtenida en la sesión `sesiones/paneton_limpio` (14 pares, 559,476 puntos brutos), visualizada en el visor Open3D embebido de la aplicación.*
 
 ## Limitaciones y alcance
 
